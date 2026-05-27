@@ -1,0 +1,31 @@
+.container {
+  position: relative;
+  width: 100%;
+  height: 6vh;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: -5%;
+  width: 110%;
+  animation: wave-drift 20s ease-in-out infinite alternate;
+}
+
+.waveBack {
+  composes: wave;
+  opacity: 0.3;
+  animation-duration: 25s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes wave-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-60px);
+  }
+}

@@ -1,0 +1,25 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: linear-gradient(
+    175deg,
+    var(--sand-light) 0%,
+    var(--sand) 20%,
+    var(--ocean-light) 50%,
+    var(--ocean) 75%,
+    var(--ocean-deep) 100%
+  );
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5vh;
+  padding: 2vh 0;
+  min-height: 0;
+}

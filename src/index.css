@@ -1,0 +1,53 @@
+:root {
+  --sand-light: #fdf6ec;
+  --sand: #f5e6c8;
+  --sand-dark: #d4b896;
+
+  --ocean-light: #7dd3c0;
+  --ocean: #2a9d8f;
+  --ocean-deep: #1a535c;
+
+  --gold: #d4af37;
+  --gold-light: #e8d48b;
+
+  --text-dark: #1b2a33;
+  --text-light: #f0ede6;
+
+  --card-bg: rgba(255, 255, 255, 0.82);
+  --card-border: rgba(255, 255, 255, 0.6);
+
+  --france-blue: #002395;
+  --france-red: #ed2939;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Outfit", system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 2.4vw;
+}
+
+html,
+body,
+#root {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
